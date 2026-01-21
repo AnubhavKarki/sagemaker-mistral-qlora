@@ -1,0 +1,6 @@
+secrets/
+lm_dataset/
+venv310/
+examples/
+training_backup.py
+
